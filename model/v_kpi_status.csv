@@ -1,0 +1,7 @@
+"kode","kpi","aktual","target","arah","status"
+"K1","Tingkat kelulusan tepat waktu","49.93","55",">=","Tidak tercapai"
+"K2","Angka putus studi","32.12","25","<=","Tidak tercapai"
+"K3","Rasio SKS lulus","73.12","75",">=","Tidak tercapai"
+"K4","Rata-rata nilai (skala 0-20)","12.69","12",">=","Tercapai"
+"K5","Mahasiswa dengan UKT lancar","88.07","85",">=","Tercapai"
+"K6","Mahasiswa berisiko tinggi (prediksi model)","24.71","20","<=","Tidak tercapai"
